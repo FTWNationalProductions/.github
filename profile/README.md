@@ -6,7 +6,7 @@
 
 ### Construímos mundos. Criamos experiências. Contamos histórias.
 
-Estúdio independente na intersecção entre narrativa, jogo e tecnologia · desde 2021
+Estúdio independente na intersecção entre narrativa, jogo e tecnologia · desde 2020
 
 [![Instagram](https://img.shields.io/badge/Instagram-7C3AED?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ftwnationalprod/)
 [![YouTube](https://img.shields.io/badge/YouTube-7C3AED?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@ftwnationalprod)
